@@ -1,0 +1,8 @@
+Video URL:
+https://karat3232.github.io/player/?list=https://raw.githubusercontent.com/karat3232/52feaefa6302164c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://karat3232.github.io/player/?list=https://raw.githubusercontent.com/karat3232/52feaefa6302164c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/0f6889e52e03f7c9d07c0a98a201c1fc.srt
